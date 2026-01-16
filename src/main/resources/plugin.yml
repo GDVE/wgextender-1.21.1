@@ -1,0 +1,9 @@
+name: 'WGExtender'
+main: wgextender.WGExtender
+api-version: '1.13'
+version: '3.1.1-fork'
+author: _Shevchik_
+depend: [WorldGuard, WorldEdit, Vault]
+commands:
+  wgextender:
+    aliases: [wgex]
